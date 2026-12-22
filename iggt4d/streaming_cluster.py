@@ -1,3 +1,4 @@
+# WHU adaptation: optional external local masks, upstream matching unchanged.
 # Copyright (c) 2026 Beijing Horizon Information Technology Co., Ltd.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -506,6 +507,30 @@ def _rewrite_saved_masks(
         )
 
 
+def _external_regions(
+    feat: torch.Tensor, masks: torch.Tensor
+) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+    """Pool unit pixel features by positive frame-local ID, with zero background."""
+    if masks.shape != feat.shape[:2] or masks.dtype not in (
+        torch.uint8, torch.int16, torch.int32, torch.int64
+    ):
+        raise ValueError("Expected an integer local mask on the feature grid")
+    masks = masks.to(device=feat.device, dtype=torch.long)
+    if (masks < 0).any():
+        raise ValueError("Use 0 for background and positive local IDs")
+    valid = masks > 0
+    labels = torch.full_like(masks, -1)
+    ids, inverse, counts = torch.unique(
+        masks[valid], sorted=True, return_inverse=True, return_counts=True
+    )
+    labels[valid] = inverse
+    sums = feat.new_zeros((ids.numel(), feat.shape[-1]))
+    sums.index_add_(0, inverse, feat[valid])
+    areas = counts.to(feat.dtype)
+    centers = F.normalize(sums / areas[:, None], dim=-1)
+    return labels, centers, areas
+
+
 class StreamingInstanceClusterer:
     """Prefer recent observations, fall back to long-term centers, then merge."""
 
@@ -562,7 +587,9 @@ class StreamingInstanceClusterer:
         self.last_seen_frames = merged_last_seen
 
     @torch.no_grad()
-    def __call__(self, frame_feature: torch.Tensor) -> torch.Tensor:
+    def __call__(
+        self, frame_feature: torch.Tensor, *, local_masks: torch.Tensor | None = None
+    ) -> torch.Tensor:
         """Return the final stable-ID mask for one instance-feature frame."""
         if frame_feature.ndim != 3:
             raise ValueError(
@@ -574,13 +601,18 @@ class StreamingInstanceClusterer:
         frame_feature = F.normalize(
             frame_feature.to(device=device, dtype=torch.float32), p=2, dim=-1
         )
-        local_labels, local_centers, local_areas = _intra_frame_cluster(
-            frame_feature,
-            self.match_threshold,
-            self.grow_threshold,
-            self.min_pixels,
-            refine_iters=1,
-        )
+        if local_masks is None:
+            local_labels, local_centers, local_areas = _intra_frame_cluster(
+                frame_feature,
+                self.match_threshold,
+                self.grow_threshold,
+                self.min_pixels,
+                refine_iters=1,
+            )
+        else:
+            local_labels, local_centers, local_areas = _external_regions(
+                frame_feature, local_masks
+            )
         feature_dim = int(frame_feature.shape[-1])
         if self.global_centers is None:
             self.global_centers = torch.empty((0, feature_dim), device=device)

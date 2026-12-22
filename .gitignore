@@ -22,3 +22,17 @@ outputs/
 *.pt
 
 .DS_Store
+
+# WHU local inputs and derived caches
+/data/
+/results/
+/tools/
+/output/
+/whu/data/
+/whu/results/
+/whu/tools/
+*.npz
+*.ply
+*.mp4
+*.onnx
+*.ckpt

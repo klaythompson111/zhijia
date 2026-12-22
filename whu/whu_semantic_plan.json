@@ -1,0 +1,23 @@
+[
+  {
+    "name": "whu_wuhan_32_yaw000",
+    "sequence": "sequences/whu_infra3d/whu_wuhan_32_yaw000",
+    "resolution": 280,
+    "save_ply": true,
+    "prediction": "results/whu_infra3d_wuhan_original/whu_wuhan_32_yaw000"
+  },
+  {
+    "name": "whu_shanghai_16_yaw000",
+    "sequence": "sequences/whu_infra3d/whu_shanghai_16_yaw000",
+    "resolution": 280,
+    "save_ply": true,
+    "prediction": "results/whu_infra3d_other_original/whu_shanghai_16_yaw000"
+  },
+  {
+    "name": "whu_nanjing_16_yaw000",
+    "sequence": "sequences/whu_infra3d/whu_nanjing_16_yaw000",
+    "resolution": 280,
+    "save_ply": true,
+    "prediction": "results/whu_infra3d_other_original/whu_nanjing_16_yaw000"
+  }
+]

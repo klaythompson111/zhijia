@@ -1,3 +1,13 @@
+# WHU 道路设施识别、跨视角实例预测与三维定位
+
+[实验记录与结论](docs/实验记录.md) · [代码改动和复现说明](docs/复现说明.md) · [查看全部改动](https://github.com/klaythompson111/zhijia/compare/iggt4d-base...main)
+
+建议先查看 [帧内掩码入口](iggt4d/streaming_cluster.py) 和 [YOLO + 局部 SAM](whu/frontend.py)，再看 [跨窗口实例网络](whu/memory.py)。前者保留了官方后续关联，后者独立采用 Any3R 与 DINOv2 特征。两条路径共用同一批设施候选。
+
+基线标签 `iggt4d-base` 保存实验采用的官方 ZIP 快照。[95 个文件的 SHA-256](upstream_manifest.json) 可核验。未记录对应的上游 Git 提交号。提交按实验阶段整理，保留上游许可证和原说明。仓库只提供代码与汇总结果，训练数据、项目权重与原始影像需另行准备。
+
+---
+
 <h1 align="center">
   <img src="assets/icon.png" alt="IGGT4D icon" width="40" align="middle">
   IGGT4D: Streaming 4D Instance-Grounded<br>

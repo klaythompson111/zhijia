@@ -1,5 +1,4 @@
 """Extract real-image and SAM-weighted ViT-S/14 descriptors without annotation access."""
-from pathlib import Path
 import sys, hashlib, json
 import numpy as np
 import cv2, torch

@@ -1,5 +1,6 @@
 """WHU ERP panorama to local masks on IGGT4D's 90-degree front grid."""
 import argparse
+import hashlib
 from pathlib import Path
 import cv2
 import numpy as np
@@ -204,7 +205,6 @@ def patches(pano, rs, engine):
                         ]
                     ]
         engine.reset_image()
-        total += 1
 
     return native
 

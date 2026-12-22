@@ -18,8 +18,6 @@ length = np.linalg.norm(ray, axis=-1)
 ray /= length[..., None]
 lon = np.arctan2(ray[..., 0], ray[..., 2]) / (2 * np.pi) + 0.5
 lat = np.arcsin(ray[..., 1]) / np.pi + 0.5
-vx = np.floor((X + 0.5) * 512 / 280).astype(int)
-vy = np.floor((Y + 0.5) * 512 / 280).astype(int)
 
 
 def data():

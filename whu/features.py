@@ -1,5 +1,7 @@
 """Build globally aligned Any3R geometry. Uses predicted categories, no measured poses or annotation IDs."""
-from pathlib import Path
+import os
+
+os.environ.setdefault("MKL_THREADING_LAYER", "SEQUENTIAL")
 import numpy as np
 from .paths import OUT, BASE, CITIES, OBS
 

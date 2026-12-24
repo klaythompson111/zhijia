@@ -66,7 +66,9 @@ def ray(frame, row):
     )
 
 
-def score(rows):
+def score(
+    rows, *, categories=None, regions=None, locator=None, cities=None, diagnostics=False
+):
     pred = {}
     for row in rows:
         key = row["city"], int(row["frame"]), int(row["mask"])
@@ -77,7 +79,10 @@ def score(rows):
     cm = np.zeros((11, 11), np.int64)
     pc = Counter()
     tp = pp = gt_count = hits = est = ref_count = seen = 0
+    unmatched_pairs = collisions = 0
     for city, run in zip(CITIES, plan):
+        if cities is not None and city not in cities:
+            continue
         frames = json.loads((ROOT / run["sequence"] / "manifest.json").read_text())[
             "frames"
         ]
@@ -99,6 +104,13 @@ def score(rows):
                 meta = {int(r[0]): r for r in z["meta"]}
                 s = z["sem"]
             vis = np.unique(seg[seg > 0])
+            if categories is not None:
+                for j in vis:
+                    label = int(categories[city, t, int(j)])
+                    if not 1 <= label <= len(classes):
+                        raise ValueError("Invalid category")
+                    meta[j][1] = label
+                    s[seg == j] = label
             boxes = projected_boxes(f, (280, 280), 0, 90)
             refs = []
             for b in boxes:
@@ -123,7 +135,10 @@ def score(rows):
                     raise ValueError("Out-of-range instance ID")
                 lut[j] = track
                 obs.append((t, track, code.get(matched.get(q), -1)))
-                tracks[track].append((t, meta[j][2], int(meta[j][1]), ray(f, meta[j])))
+                view = ray(f, meta[j])
+                if regions is not None:
+                    view.update(regions[city, t, int(j)])
+                tracks[track].append((t, meta[j][2], int(meta[j][1]), view))
             u = unique[t].astype(bool)
             sem = targets[t][u].astype(int)
             ins = instances[t][u].astype(int)
@@ -137,13 +152,20 @@ def score(rows):
         if obs:
             time, ids, matched = np.array(obs).T
             a, b = pair_counts(np.zeros_like(time), time, ids, matched)
+            if diagnostics:
+                same = ids[:, None] == ids
+                collisions += int(np.triu(same & (time[:, None] == time), 1).sum())
+                linked = same & (time[:, None] > time)
+                unmatched_pairs += int(
+                    (linked & ((matched[:, None] < 0) | (matched < 0))).sum()
+                )
             tp += a
             pp += b
         coords = defaultdict(list)
         for group in tracks.values():
             keep = list({o[0]: o for o in sorted(group, key=lambda v: v[1])}.values())
             cl = Counter(v[2] for v in keep).most_common(1)[0][0]
-            pt = triangulate([v[3] for v in keep])
+            pt = (locator or triangulate)([v[3] for v in keep])
             if pt is not None:
                 coords[cl].append(pt)
         ref_count += len(truth)
@@ -154,7 +176,7 @@ def score(rows):
             hits += len(match_boxes(1 / (1 + dist), 0.5))
     if seen != len(pred):
         raise ValueError("Unexpected predictions")
-    return dict(
+    result = dict(
         candidates=seen,
         pairs=gt_count,
         correct=tp,
@@ -167,6 +189,13 @@ def score(rows):
         facilities=ref_count,
         xyz1=2 * hits / (est + ref_count),
     )
+    if diagnostics:
+        result.update(
+            same_frame=collisions,
+            unmatched_pairs=unmatched_pairs,
+            different_ids=pp - tp - unmatched_pairs,
+        )
+    return result
 
 
 if __name__ == "__main__":

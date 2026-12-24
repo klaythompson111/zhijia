@@ -10,8 +10,12 @@ from .visual_pose import OUT, load_scene
 from .decoder_predict import PRED, MODES
 
 
-def run(dense=False):
-    if dense:
+def run(dense=False, query=False):
+    if query:
+        from .query_predict import MODES as QUERY
+
+        modes = ["dense_safe_fusion"] + list(QUERY)
+    elif dense:
         from .dense_predict import MODES as DENSE
 
         modes = ["damped_edge", "rule_blend", "new_full"] + list(DENSE)
@@ -74,7 +78,7 @@ def run(dense=False):
         rows.append(row)
         for label in details(matrices[name])[1]:
             classes.append(dict(mode=name, **label))
-    prefix = "dense" if dense else "decoder"
+    prefix = "query" if query else "dense" if dense else "decoder"
     save(OUT / f"{prefix}_detail.csv", rows)
     save(OUT / f"{prefix}_classes.csv", classes)
 
@@ -84,4 +88,6 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--dense", action="store_true")
-    run(parser.parse_args().dense)
+    parser.add_argument("--query", action="store_true")
+    args = parser.parse_args()
+    run(args.dense, args.query)

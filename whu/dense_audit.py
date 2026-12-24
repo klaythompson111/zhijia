@@ -19,8 +19,13 @@ def measure(gt, pred):
     return ref // 1000000, ok
 
 
-def run():
-    modes = ["rule_blend", "new_full", *MODES]
+def run(query=False):
+    if query:
+        from .query_predict import MODES as QUERY
+
+        modes = ["dense_safe_fusion", *QUERY]
+    else:
+        modes = ["rule_blend", "new_full", *MODES]
     stats = {(m, k): Counter() for m in modes for k in range(11)}
     for city in CITIES:
         scene = load_scene(city, "regular")
@@ -43,7 +48,7 @@ def run():
             keep = (gt > 0) | (pred > 0)
             a, b = gt[keep], pred[keep]
             category, ok = measure(a, b)
-            if m == "rule_blend":
+            if m == modes[0]:
                 before = ok
             for k in range(11):
                 sel = category == k if k else np.ones_like(ok)
@@ -84,8 +89,12 @@ def run():
                 **{key: r.get(key) for key in keys},
             )
         )
-    save(OUT / "dense_instances.csv", rows)
+    save(OUT / ("query_instances.csv" if query else "dense_instances.csv"), rows)
 
 
 if __name__ == "__main__":
-    run()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--query", action="store_true")
+    run(parser.parse_args().query)

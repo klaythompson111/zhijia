@@ -127,31 +127,34 @@ def main():
 
     from .decoder_predict import MODES as DECODERS
     from .dense_predict import MODES as DENSE
+    from .query_predict import MODES as QUERY
 
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--metric", action="store_true")
     group.add_argument("--decoder", action="store_true")
     group.add_argument("--dense", action="store_true")
+    group.add_argument("--query", action="store_true")
     parser.add_argument(
         "--modes",
         nargs="+",
-        choices=list(VARIANTS) + MODES + list(DECODERS) + list(DENSE),
+        choices=list(VARIANTS) + MODES + list(DECODERS) + list(DENSE) + list(QUERY),
     )
     args = parser.parse_args()
     ins = args.gauge == "ins"
     if ins and args.modes and set(args.modes) - {"baseline", "weak", "paths"}:
         parser.error("INS controls: baseline, weak, paths only")
-    if (args.metric or args.decoder or args.dense) and ins:
+    if (args.metric or args.decoder or args.dense or args.query) and ins:
         parser.error("Metric experiments require rigid or sim3")
-    defaults = (
-        DENSE
-        if args.dense
-        else DECODERS
-        if args.decoder
-        else MODES
-        if args.metric
-        else VARIANTS
-    )
+    prefix, defaults = "", VARIANTS
+    for flag, key, options in (
+        (args.query, "query_", QUERY),
+        (args.dense, "dense_", DENSE),
+        (args.decoder, "decoder_", DECODERS),
+        (args.metric, "metric_", MODES),
+    ):
+        if flag:
+            prefix, defaults = key, options
+    projection_cache = {} if args.query else None
     regions = observations() if ins else None
     results = []
     for mode in args.modes or (["baseline", "weak", "paths"] if ins else defaults):
@@ -162,7 +165,7 @@ def main():
         for city in CITIES:
             obs, xyz, record = load(mode, city, args.gauge)
             if not ins:
-                if mode in DECODERS or mode in DENSE:
+                if mode in DECODERS or mode in DENSE or mode in QUERY:
                     with np.load(OUT / "predictions" / mode / f"{city}.npz") as z:
                         if "raster" in z.files:
                             rasters[city] = z["raster"]
@@ -182,6 +185,7 @@ def main():
                 diagnostics=True,
                 extended=True,
                 rasters=rasters,
+                projection_cache=projection_cache,
             )
             if city == "all":
                 print(
@@ -205,15 +209,6 @@ def main():
             )
     OUT.mkdir(parents=True, exist_ok=True)
     suffix = "_subset" if args.modes else ""
-    prefix = (
-        "dense_"
-        if args.dense
-        else "decoder_"
-        if args.decoder
-        else "metric_"
-        if args.metric
-        else ""
-    )
     save(OUT / f"{prefix}{args.gauge}{suffix}.csv", results)
 
 

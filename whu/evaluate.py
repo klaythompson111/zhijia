@@ -77,6 +77,7 @@ def score(
     positions=None,
     extended=False,
     rasters=None,
+    projection_cache=None,
 ):
     boundaries = Counter()
     if positions is not None and (regions is not None or locator is not None):
@@ -123,7 +124,13 @@ def score(
                         raise ValueError("Invalid category")
                     meta[j][1] = label
                     s[seg == j] = label
-            boxes = projected_boxes(f, (280, 280), 0, 90)
+            key = (city, t, f["source_stem"])
+            if projection_cache is not None and key in projection_cache:
+                boxes = projection_cache[key]
+            else:
+                boxes = projected_boxes(f, (280, 280), 0, 90)
+                if projection_cache is not None:
+                    projection_cache[key] = boxes
             refs = []
             for b in boxes:
                 key = (
@@ -169,7 +176,12 @@ def score(
             points.append(
                 np.where(s[u] > 0, s[u].astype(int) * 1000000 + lut[seg[u]], 0)
             )
-        pc.update(inst(np.concatenate(gts), np.concatenate(points)))
+        g, p = np.concatenate(gts), np.concatenate(points)
+        # Joint background cannot contribute to any instance intersection or union.
+        if projection_cache is not None:
+            keep = (g > 0) | (p > 0)
+            g, p = g[keep], p[keep]
+        pc.update(inst(g, p))
         gt_count += sum(n * (n - 1) // 2 for n in counts.values())
         if obs:
             time, ids, matched = np.array(obs).T

@@ -126,20 +126,32 @@ def main():
     from .metric_predict import MODES
 
     from .decoder_predict import MODES as DECODERS
+    from .dense_predict import MODES as DENSE
 
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--metric", action="store_true")
     group.add_argument("--decoder", action="store_true")
+    group.add_argument("--dense", action="store_true")
     parser.add_argument(
-        "--modes", nargs="+", choices=list(VARIANTS) + MODES + list(DECODERS)
+        "--modes",
+        nargs="+",
+        choices=list(VARIANTS) + MODES + list(DECODERS) + list(DENSE),
     )
     args = parser.parse_args()
     ins = args.gauge == "ins"
     if ins and args.modes and set(args.modes) - {"baseline", "weak", "paths"}:
         parser.error("INS controls: baseline, weak, paths only")
-    if (args.metric or args.decoder) and ins:
+    if (args.metric or args.decoder or args.dense) and ins:
         parser.error("Metric experiments require rigid or sim3")
-    defaults = DECODERS if args.decoder else MODES if args.metric else VARIANTS
+    defaults = (
+        DENSE
+        if args.dense
+        else DECODERS
+        if args.decoder
+        else MODES
+        if args.metric
+        else VARIANTS
+    )
     regions = observations() if ins else None
     results = []
     for mode in args.modes or (["baseline", "weak", "paths"] if ins else defaults):
@@ -150,7 +162,7 @@ def main():
         for city in CITIES:
             obs, xyz, record = load(mode, city, args.gauge)
             if not ins:
-                if mode in DECODERS:
+                if mode in DECODERS or mode in DENSE:
                     with np.load(OUT / "predictions" / mode / f"{city}.npz") as z:
                         if "raster" in z.files:
                             rasters[city] = z["raster"]
@@ -193,7 +205,15 @@ def main():
             )
     OUT.mkdir(parents=True, exist_ok=True)
     suffix = "_subset" if args.modes else ""
-    prefix = "decoder_" if args.decoder else "metric_" if args.metric else ""
+    prefix = (
+        "dense_"
+        if args.dense
+        else "decoder_"
+        if args.decoder
+        else "metric_"
+        if args.metric
+        else ""
+    )
     save(OUT / f"{prefix}{args.gauge}{suffix}.csv", results)
 
 

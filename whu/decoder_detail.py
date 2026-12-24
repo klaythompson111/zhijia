@@ -10,8 +10,13 @@ from .visual_pose import OUT, load_scene
 from .decoder_predict import PRED, MODES
 
 
-def run():
-    modes = ["damped_edge"] + list(MODES)
+def run(dense=False):
+    if dense:
+        from .dense_predict import MODES as DENSE
+
+        modes = ["damped_edge", "rule_blend", "new_full"] + list(DENSE)
+    else:
+        modes = ["damped_edge"] + list(MODES)
     rows = []
     matrices = {k: np.zeros((11, 11), np.int64) for k in modes}
     classes = []
@@ -69,9 +74,14 @@ def run():
         rows.append(row)
         for label in details(matrices[name])[1]:
             classes.append(dict(mode=name, **label))
-    save(OUT / "decoder_detail.csv", rows)
-    save(OUT / "decoder_classes.csv", classes)
+    prefix = "dense" if dense else "decoder"
+    save(OUT / f"{prefix}_detail.csv", rows)
+    save(OUT / f"{prefix}_classes.csv", classes)
 
 
 if __name__ == "__main__":
-    run()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dense", action="store_true")
+    run(parser.parse_args().dense)

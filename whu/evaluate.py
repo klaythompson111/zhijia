@@ -76,6 +76,7 @@ def score(
     diagnostics=False,
     positions=None,
     extended=False,
+    rasters=None,
 ):
     boundaries = Counter()
     if positions is not None and (regions is not None or locator is not None):
@@ -150,6 +151,16 @@ def score(
                 if regions is not None:
                     view.update(regions[city, t, int(j)])
                 tracks[track].append((t, meta[j][2], int(meta[j][1]), view))
+            # Preserve the detector candidates for box/center metrics. Only the
+            # projected point metrics consume the decoder's new pixel assignments.
+            if rasters is not None and city in rasters:
+                seg = rasters[city][t]
+                if seg.shape != s.shape or not np.isin(seg, np.r_[0, vis]).all():
+                    raise ValueError("Invalid predicted mask IDs")
+                labels = np.zeros_like(lut)
+                for j in vis:
+                    labels[j] = int(meta[j][1])
+                s = labels[seg]
             u = unique[t].astype(bool)
             sem = targets[t][u].astype(int)
             ins = instances[t][u].astype(int)

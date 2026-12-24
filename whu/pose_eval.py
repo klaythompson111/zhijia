@@ -125,24 +125,35 @@ def main():
     parser.add_argument("--gauge", choices=["ins", "sim3", "rigid"], default="sim3")
     from .metric_predict import MODES
 
-    parser.add_argument("--metric", action="store_true")
-    parser.add_argument("--modes", nargs="+", choices=list(VARIANTS) + MODES)
+    from .decoder_predict import MODES as DECODERS
+
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--metric", action="store_true")
+    group.add_argument("--decoder", action="store_true")
+    parser.add_argument(
+        "--modes", nargs="+", choices=list(VARIANTS) + MODES + list(DECODERS)
+    )
     args = parser.parse_args()
     ins = args.gauge == "ins"
     if ins and args.modes and set(args.modes) - {"baseline", "weak", "paths"}:
         parser.error("INS controls: baseline, weak, paths only")
-    if args.metric and ins:
+    if (args.metric or args.decoder) and ins:
         parser.error("Metric experiments require rigid or sim3")
-    defaults = MODES if args.metric else VARIANTS
+    defaults = DECODERS if args.decoder else MODES if args.metric else VARIANTS
     regions = observations() if ins else None
     results = []
     for mode in args.modes or (["baseline", "weak", "paths"] if ins else defaults):
         records = []
+        rasters = {}
         rows = predictions(mode)[0] if ins else []
         locations = {} if not ins else None
         for city in CITIES:
             obs, xyz, record = load(mode, city, args.gauge)
             if not ins:
+                if mode in DECODERS:
+                    with np.load(OUT / "predictions" / mode / f"{city}.npz") as z:
+                        if "raster" in z.files:
+                            rasters[city] = z["raster"]
                 rows.extend(obs)
                 locations.update(xyz)
             records.append(record)
@@ -158,6 +169,7 @@ def main():
                 cities=None if city == "all" else [city],
                 diagnostics=True,
                 extended=True,
+                rasters=rasters,
             )
             if city == "all":
                 print(
@@ -181,7 +193,7 @@ def main():
             )
     OUT.mkdir(parents=True, exist_ok=True)
     suffix = "_subset" if args.modes else ""
-    prefix = "metric_" if args.metric else ""
+    prefix = "decoder_" if args.decoder else "metric_" if args.metric else ""
     save(OUT / f"{prefix}{args.gauge}{suffix}.csv", results)
 
 

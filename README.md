@@ -1,5 +1,7 @@
 # WHU 道路设施识别、跨视角实例预测与三维定位
 
+[最新实验：米制尺度恢复、双向交叉注意力和像素深度残差](docs/米制尺度与像素残差.md) · [上轮预测位姿基线](docs/预测位姿与联合训练.md)
+
 [实验记录与结论](docs/实验记录.md) · [代码改动和复现说明](docs/复现说明.md) · [查看全部改动](https://github.com/klaythompson111/zhijia/compare/iggt4d-base...main)
 
 建议先查看 [帧内掩码入口](iggt4d/streaming_cluster.py) 和 [YOLO + 局部 SAM](whu/frontend.py)，再看 [跨窗口实例网络](whu/memory.py)。前者保留了官方后续关联，后者独立采用 Any3R 与 DINOv2 特征。两条路径共用同一批设施候选。

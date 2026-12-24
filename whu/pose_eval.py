@@ -123,14 +123,20 @@ def aggregate(v):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--gauge", choices=["ins", "sim3", "rigid"], default="sim3")
-    parser.add_argument("--modes", nargs="+", choices=list(VARIANTS))
+    from .metric_predict import MODES
+
+    parser.add_argument("--metric", action="store_true")
+    parser.add_argument("--modes", nargs="+", choices=list(VARIANTS) + MODES)
     args = parser.parse_args()
     ins = args.gauge == "ins"
     if ins and args.modes and set(args.modes) - {"baseline", "weak", "paths"}:
         parser.error("INS controls: baseline, weak, paths only")
+    if args.metric and ins:
+        parser.error("Metric experiments require rigid or sim3")
+    defaults = MODES if args.metric else VARIANTS
     regions = observations() if ins else None
     results = []
-    for mode in args.modes or (["baseline", "weak", "paths"] if ins else VARIANTS):
+    for mode in args.modes or (["baseline", "weak", "paths"] if ins else defaults):
         records = []
         rows = predictions(mode)[0] if ins else []
         locations = {} if not ins else None
@@ -175,7 +181,8 @@ def main():
             )
     OUT.mkdir(parents=True, exist_ok=True)
     suffix = "_subset" if args.modes else ""
-    save(OUT / f"{args.gauge}{suffix}.csv", results)
+    prefix = "metric_" if args.metric else ""
+    save(OUT / f"{prefix}{args.gauge}{suffix}.csv", results)
 
 
 if __name__ == "__main__":

@@ -29,7 +29,7 @@ class Memory(nn.Module):
         self.key = nn.Linear(32, 16)
         self.fresh = nn.Linear(32, 1)
 
-    def forward(self, x, pair, past):
+    def forward(self, x, pair, past, *, return_features=False):
         # Masked attention reads all prior keys in one pass. The diagonal denotes NEW.
         if self.dim == 13:
             x = F.pad(x[:, :21], (0, 2))
@@ -48,7 +48,8 @@ class Memory(nn.Module):
         )
         h = self.norm(h + self.out((att @ v).transpose(0, 1).reshape(len(x), 32)))
         logits = self.query(h) @ self.key(h).T / 4 + b[4]
-        return torch.where(diag, self.fresh(h), logits.masked_fill(~past, -1.0e4))
+        logits = torch.where(diag, self.fresh(h), logits.masked_fill(~past, -1.0e4))
+        return (logits, h) if return_features else logits
 
 
 def data(c, device="cuda"):

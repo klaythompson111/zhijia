@@ -67,8 +67,19 @@ def ray(frame, row):
 
 
 def score(
-    rows, *, categories=None, regions=None, locator=None, cities=None, diagnostics=False
+    rows,
+    *,
+    categories=None,
+    regions=None,
+    locator=None,
+    cities=None,
+    diagnostics=False,
+    positions=None,
+    extended=False,
 ):
+    boundaries = Counter()
+    if positions is not None and (regions is not None or locator is not None):
+        raise ValueError("Precomputed locations cannot be mixed with measured views")
     pred = {}
     for row in rows:
         key = row["city"], int(row["frame"]), int(row["mask"])
@@ -135,7 +146,7 @@ def score(
                     raise ValueError("Out-of-range instance ID")
                 lut[j] = track
                 obs.append((t, track, code.get(matched.get(q), -1)))
-                view = ray(f, meta[j])
+                view = ray(f, meta[j]) if positions is None else None
                 if regions is not None:
                     view.update(regions[city, t, int(j)])
                 tracks[track].append((t, meta[j][2], int(meta[j][1]), view))
@@ -162,10 +173,14 @@ def score(
             tp += a
             pp += b
         coords = defaultdict(list)
-        for group in tracks.values():
+        for track, group in tracks.items():
             keep = list({o[0]: o for o in sorted(group, key=lambda v: v[1])}.values())
             cl = Counter(v[2] for v in keep).most_common(1)[0][0]
-            pt = (locator or triangulate)([v[3] for v in keep])
+            pt = (
+                positions.get((city, track))
+                if positions is not None
+                else (locator or triangulate)([v[3] for v in keep])
+            )
             if pt is not None:
                 coords[cl].append(pt)
         ref_count += len(truth)
@@ -174,6 +189,11 @@ def score(
             gt = np.array([p for (k, _), p in truth.items() if k == cl]).reshape(-1, 3)
             dist = np.linalg.norm(gt[:, None] - np.array(v)[None, :], axis=2)
             hits += len(match_boxes(1 / (1 + dist), 0.5))
+            if extended:
+                for tol in (0.5, 2, 5):
+                    boundaries[tol] += len(match_boxes(1 / (1 + dist), 1 / (1 + tol)))
+    if positions is not None and cities is None and est != len(positions):
+        raise ValueError("Unmatched location keys")
     if seen != len(pred):
         raise ValueError("Unexpected predictions")
     result = dict(
@@ -194,6 +214,38 @@ def score(
             same_frame=collisions,
             unmatched_pairs=unmatched_pairs,
             different_ids=pp - tp - unmatched_pairs,
+        )
+    if extended:
+        mask_scores = instance_report(pc)
+        result.update(
+            {
+                k: mask_scores[k]
+                for k in [
+                    "nGT",
+                    "nPred",
+                    "TP50",
+                    "F1_25",
+                    "F1_75",
+                    "P50",
+                    "R50",
+                    "PQ50",
+                    "bestIoU",
+                ]
+            }
+        )
+        result.update(
+            {
+                f"xyz{tol}": 2 * boundaries[tol] / (est + ref_count)
+                for tol in (0.5, 2, 5)
+            }
+        )
+        result.update(
+            boxP=tp / max(pp, 1),
+            boxR=tp / gt_count,
+            xyzP=hits / max(est, 1),
+            xyzR=hits / ref_count,
+            missed=gt_count - tp,
+            foregroundF1=details(cm)[0]["fg_F1"],
         )
     return result
 

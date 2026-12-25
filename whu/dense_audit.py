@@ -19,8 +19,12 @@ def measure(gt, pred):
     return ref // 1000000, ok
 
 
-def run(query=False):
-    if query:
+def run(query=False, slots=False):
+    if slots:
+        from .slot_predict import MODES as SLOTS
+
+        modes = ["query_support", "dense_safe_fusion", "query_aligned_cross", *SLOTS]
+    elif query:
         from .query_predict import MODES as QUERY
 
         modes = ["dense_safe_fusion", *QUERY]
@@ -89,7 +93,8 @@ def run(query=False):
                 **{key: r.get(key) for key in keys},
             )
         )
-    save(OUT / ("query_instances.csv" if query else "dense_instances.csv"), rows)
+    prefix = "slot" if slots else "query" if query else "dense"
+    save(OUT / f"{prefix}_instances.csv", rows)
 
 
 if __name__ == "__main__":
@@ -97,4 +102,6 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--query", action="store_true")
-    run(parser.parse_args().query)
+    parser.add_argument("--slots", action="store_true")
+    args = parser.parse_args()
+    run(args.query, args.slots)

@@ -128,25 +128,33 @@ def main():
     from .decoder_predict import MODES as DECODERS
     from .dense_predict import MODES as DENSE
     from .query_predict import MODES as QUERY
+    from .slot_predict import MODES as SLOTS
 
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--metric", action="store_true")
     group.add_argument("--decoder", action="store_true")
     group.add_argument("--dense", action="store_true")
     group.add_argument("--query", action="store_true")
+    group.add_argument("--slots", action="store_true")
     parser.add_argument(
         "--modes",
         nargs="+",
-        choices=list(VARIANTS) + MODES + list(DECODERS) + list(DENSE) + list(QUERY),
+        choices=list(VARIANTS)
+        + MODES
+        + list(DECODERS)
+        + list(DENSE)
+        + list(QUERY)
+        + SLOTS,
     )
     args = parser.parse_args()
     ins = args.gauge == "ins"
     if ins and args.modes and set(args.modes) - {"baseline", "weak", "paths"}:
         parser.error("INS controls: baseline, weak, paths only")
-    if (args.metric or args.decoder or args.dense or args.query) and ins:
+    if (args.metric or args.decoder or args.dense or args.query or args.slots) and ins:
         parser.error("Metric experiments require rigid or sim3")
     prefix, defaults = "", VARIANTS
     for flag, key, options in (
+        (args.slots, "slot_", SLOTS),
         (args.query, "query_", QUERY),
         (args.dense, "dense_", DENSE),
         (args.decoder, "decoder_", DECODERS),
@@ -154,7 +162,7 @@ def main():
     ):
         if flag:
             prefix, defaults = key, options
-    projection_cache = {} if args.query else None
+    projection_cache = {} if args.query or args.slots else None
     regions = observations() if ins else None
     results = []
     for mode in args.modes or (["baseline", "weak", "paths"] if ins else defaults):
@@ -165,7 +173,7 @@ def main():
         for city in CITIES:
             obs, xyz, record = load(mode, city, args.gauge)
             if not ins:
-                if mode in DECODERS or mode in DENSE or mode in QUERY:
+                if mode in DECODERS or mode in DENSE or mode in QUERY or mode in SLOTS:
                     with np.load(OUT / "predictions" / mode / f"{city}.npz") as z:
                         if "raster" in z.files:
                             rasters[city] = z["raster"]

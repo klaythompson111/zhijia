@@ -19,8 +19,12 @@ def measure(gt, pred):
     return ref // 1000000, ok
 
 
-def run(query=False, slots=False):
-    if slots:
+def run(query=False, slots=False, solo=False):
+    if solo:
+        from .solo_predict import MODES as SOLO
+
+        modes = ["slot_one", "query_support", *SOLO]
+    elif slots:
         from .slot_predict import MODES as SLOTS
 
         modes = ["query_support", "dense_safe_fusion", "query_aligned_cross", *SLOTS]
@@ -93,7 +97,7 @@ def run(query=False, slots=False):
                 **{key: r.get(key) for key in keys},
             )
         )
-    prefix = "slot" if slots else "query" if query else "dense"
+    prefix = "solo" if solo else "slot" if slots else "query" if query else "dense"
     save(OUT / f"{prefix}_instances.csv", rows)
 
 
@@ -103,5 +107,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--query", action="store_true")
     parser.add_argument("--slots", action="store_true")
+    parser.add_argument("--solo", action="store_true")
     args = parser.parse_args()
-    run(args.query, args.slots)
+    run(args.query, args.slots, args.solo)

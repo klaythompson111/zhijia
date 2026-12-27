@@ -10,8 +10,12 @@ from .visual_pose import OUT, load_scene
 from .decoder_predict import PRED, MODES
 
 
-def run(dense=False, query=False):
-    if query:
+def run(dense=False, query=False, solo=False):
+    if solo:
+        from .solo_predict import MODES as SOLO
+
+        modes = ["slot_one", *SOLO]
+    elif query:
         from .query_predict import MODES as QUERY
 
         modes = ["dense_safe_fusion"] + list(QUERY)
@@ -78,7 +82,7 @@ def run(dense=False, query=False):
         rows.append(row)
         for label in details(matrices[name])[1]:
             classes.append(dict(mode=name, **label))
-    prefix = "query" if query else "dense" if dense else "decoder"
+    prefix = "solo" if solo else "query" if query else "dense" if dense else "decoder"
     save(OUT / f"{prefix}_detail.csv", rows)
     save(OUT / f"{prefix}_classes.csv", classes)
 
@@ -89,5 +93,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--dense", action="store_true")
     parser.add_argument("--query", action="store_true")
+    parser.add_argument("--solo", action="store_true")
     args = parser.parse_args()
-    run(args.dense, args.query)
+    run(args.dense, args.query, args.solo)

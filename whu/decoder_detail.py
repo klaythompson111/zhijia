@@ -10,8 +10,12 @@ from .visual_pose import OUT, load_scene
 from .decoder_predict import PRED, MODES
 
 
-def run(dense=False, query=False, solo=False):
-    if solo:
+def run(dense=False, query=False, solo=False, align=False):
+    if align:
+        from .align_predict import MODES as ALIGN
+
+        modes = ["solo_depth_compact", "slot_one", *ALIGN]
+    elif solo:
         from .solo_predict import MODES as SOLO
 
         modes = ["slot_one", *SOLO]
@@ -82,7 +86,17 @@ def run(dense=False, query=False, solo=False):
         rows.append(row)
         for label in details(matrices[name])[1]:
             classes.append(dict(mode=name, **label))
-    prefix = "solo" if solo else "query" if query else "dense" if dense else "decoder"
+    prefix = (
+        "align"
+        if align
+        else "solo"
+        if solo
+        else "query"
+        if query
+        else "dense"
+        if dense
+        else "decoder"
+    )
     save(OUT / f"{prefix}_detail.csv", rows)
     save(OUT / f"{prefix}_classes.csv", classes)
 
@@ -94,5 +108,6 @@ if __name__ == "__main__":
     parser.add_argument("--dense", action="store_true")
     parser.add_argument("--query", action="store_true")
     parser.add_argument("--solo", action="store_true")
+    parser.add_argument("--align", action="store_true")
     args = parser.parse_args()
-    run(args.dense, args.query, args.solo)
+    run(args.dense, args.query, args.solo, args.align)

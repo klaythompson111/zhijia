@@ -132,7 +132,10 @@ def main():
 
     from .solo_predict import MODES as SOLO
 
+    from .align_predict import MODES as ALIGN
+
     group = parser.add_mutually_exclusive_group()
+    group.add_argument("--align", action="store_true")
     group.add_argument("--solo", action="store_true")
     group.add_argument("--metric", action="store_true")
     group.add_argument("--decoder", action="store_true")
@@ -148,7 +151,8 @@ def main():
         + list(DENSE)
         + list(QUERY)
         + SLOTS
-        + list(SOLO),
+        + list(SOLO)
+        + list(ALIGN),
     )
     args = parser.parse_args()
     ins = args.gauge == "ins"
@@ -161,10 +165,12 @@ def main():
         or args.query
         or args.slots
         or args.solo
+        or args.align
     ) and ins:
         parser.error("Metric experiments require rigid or sim3")
     prefix, defaults = "", VARIANTS
     for flag, key, options in (
+        (args.align, "align_", ALIGN),
         (args.solo, "solo_", SOLO),
         (args.slots, "slot_", SLOTS),
         (args.query, "query_", QUERY),
@@ -174,7 +180,9 @@ def main():
     ):
         if flag:
             prefix, defaults = key, options
-    projection_cache = {} if args.query or args.slots or args.solo else None
+    projection_cache = (
+        {} if args.query or args.slots or args.solo or args.align else None
+    )
     regions = observations() if ins else None
     results = []
     for mode in args.modes or (["baseline", "weak", "paths"] if ins else defaults):
@@ -191,6 +199,7 @@ def main():
                     or mode in QUERY
                     or mode in SLOTS
                     or mode in SOLO
+                    or mode in ALIGN
                 ):
                     with np.load(OUT / "predictions" / mode / f"{city}.npz") as z:
                         if "raster" in z.files:

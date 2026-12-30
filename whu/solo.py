@@ -45,8 +45,8 @@ class Solo(nn.Module):
         self.write = nn.Linear(32, 16)
         self.read = nn.Linear(32, 16)
 
-    def forward(self, b, offset=0.0):
-        context, shared, competition, _ = self.flags
+    def relations(self, b):
+        context = self.flags[0]
         n = len(b["x"])
         if self.arm == "compact":
             h = self.obs(b["x"] * b["keep"]) + 0.1 * self.pixel(b["sample"]).mean(1)
@@ -70,6 +70,10 @@ class Solo(nn.Module):
                 start = start.tanh()
             fwd = pair - start[:, None]
             rev = fwd.T
+        return h, fwd, rev
+
+    def assign(self, b, h, fwd, rev, offset):
+        _, shared, competition, _ = self.flags
         logits = fwd + rev + offset
         edge = transport(logits[None], b["past"], competition)[0]
         p = propagate(edge[None])[0]
@@ -89,6 +93,9 @@ class Solo(nn.Module):
             return torch.where(b["eye"], 0.0, x.masked_fill(~mask, -1e4))
 
         return p, head(fwd, b["past"]), head(rev.T, b["past"].T)
+
+    def forward(self, b, offset=0.0):
+        return self.assign(b, *self.relations(b), offset)
 
 
 def batch(b):

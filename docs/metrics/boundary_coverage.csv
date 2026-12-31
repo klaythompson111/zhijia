@@ -1,0 +1,7 @@
+city,category,instances,total,covered,frac
+Wuhan,Cylindrical Bollard,46,507,446,0.8796844181459567
+Wuhan,Manhole,21,758,496,0.6543535620052771
+Shanghai,Cylindrical Bollard,1,123,0,0.0
+Shanghai,Manhole,3,45,18,0.4
+Nanjing,Cylindrical Bollard,11,339,204,0.6017699115044248
+Nanjing,Manhole,9,716,358,0.5

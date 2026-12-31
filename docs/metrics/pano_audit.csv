@@ -1,0 +1,421 @@
+mode,city,seed,category,old,tile_prompts,projection_prompts,admitted,with_view_support,cross_attention_sum,gt,old_tp,added_tp,added_fp,total_tp
+pq_hybrid_pixel,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,,507,365,0,0,365
+pq_hybrid_pixel,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_hybrid,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_prior_only,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_hybrid_proj,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,1.978163242340088,507,365,0,1,365
+pq_plain,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,0.8669464588165283,507,365,0,1,365
+pq_context,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,27,Cylindrical Bollard,46,121,44,2,0,1.8193132877349854,507,365,0,0,365
+pq_contrast,Wuhan,27,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,,507,366,0,0,366
+pq_hybrid_pixel,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,,507,366,0,0,366
+pq_hybrid,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,,507,366,0,1,366
+pq_prior_only,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,,507,366,0,0,366
+pq_hybrid_proj,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,1.97459077835083,507,366,0,0,366
+pq_plain,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,1.498410940170288,507,366,0,0,366
+pq_context,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,57,Cylindrical Bollard,46,121,44,2,0,1.9426422119140625,507,366,0,0,366
+pq_contrast,Wuhan,57,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,,507,370,0,0,370
+pq_hybrid_pixel,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,,507,370,0,1,370
+pq_hybrid,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,,507,370,0,1,370
+pq_prior_only,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,,507,370,0,1,370
+pq_hybrid_proj,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,1.9951953887939453,507,370,0,1,370
+pq_plain,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,0.9556700587272644,507,370,0,1,370
+pq_context,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,87,Cylindrical Bollard,46,121,44,2,0,1.89924955368042,507,370,0,1,370
+pq_contrast,Wuhan,87,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_hybrid_pixel,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_hybrid,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_prior_only,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_hybrid_proj,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,1.976144552230835,507,369,0,1,369
+pq_plain,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,0.8317692279815674,507,369,0,1,369
+pq_context,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,101,Cylindrical Bollard,46,121,44,2,0,1.8040399551391602,507,369,0,1,369
+pq_contrast,Wuhan,101,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_hybrid_pixel,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_hybrid,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_prior_only,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,,507,365,0,1,365
+pq_hybrid_proj,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,1.9922502040863037,507,365,0,1,365
+pq_plain,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,0.5933170914649963,507,365,0,1,365
+pq_context,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,102,Cylindrical Bollard,46,121,44,2,0,1.993075966835022,507,365,0,0,365
+pq_contrast,Wuhan,102,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,,507,366,0,0,366
+pq_hybrid_pixel,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,,507,366,0,1,366
+pq_hybrid,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,,507,366,0,1,366
+pq_prior_only,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,,507,366,0,1,366
+pq_hybrid_proj,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,1.9789137840270996,507,366,0,1,366
+pq_plain,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,1.1469156742095947,507,366,0,0,366
+pq_context,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,103,Cylindrical Bollard,46,121,44,2,0,1.9775160551071167,507,366,0,0,366
+pq_contrast,Wuhan,103,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,,507,363,0,0,363
+pq_hybrid_pixel,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,,507,363,0,0,363
+pq_hybrid,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,,507,363,0,1,363
+pq_prior_only,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,,507,363,0,0,363
+pq_hybrid_proj,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,1.9783624410629272,507,363,0,0,363
+pq_plain,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,1.1717910766601562,507,363,0,0,363
+pq_context,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,104,Cylindrical Bollard,46,121,44,2,0,1.8798713684082031,507,363,0,0,363
+pq_contrast,Wuhan,104,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,,507,370,0,0,370
+pq_hybrid_pixel,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,,507,370,0,0,370
+pq_hybrid,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,,507,370,0,1,370
+pq_prior_only,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,,507,370,0,0,370
+pq_hybrid_proj,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,1.9874012470245361,507,370,0,0,370
+pq_plain,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,0.9987792372703552,507,370,0,0,370
+pq_context,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,105,Cylindrical Bollard,46,121,44,2,0,0.937664270401001,507,370,0,0,370
+pq_contrast,Wuhan,105,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,,507,368,0,0,368
+pq_hybrid_pixel,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,,507,368,0,0,368
+pq_hybrid,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,,507,368,0,1,368
+pq_prior_only,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,,507,368,0,0,368
+pq_hybrid_proj,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,1.9835069179534912,507,368,0,0,368
+pq_plain,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,1.3858838081359863,507,368,0,0,368
+pq_context,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,106,Cylindrical Bollard,46,121,44,2,0,1.701812982559204,507,368,0,0,368
+pq_contrast,Wuhan,106,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,,507,369,0,0,369
+pq_hybrid_pixel,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_hybrid,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_prior_only,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_prior_only,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_proj,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,,507,369,0,1,369
+pq_hybrid_proj,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_plain,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,1.9810340404510498,507,369,0,1,369
+pq_plain,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_context,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,1.2052290439605713,507,369,0,1,369
+pq_context,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_contrast,Wuhan,107,Cylindrical Bollard,46,121,44,2,0,1.9993761777877808,507,369,0,1,369
+pq_contrast,Wuhan,107,Manhole,21,49,33,1,0,,758,426,25,3,451
+pq_hybrid_pixel,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,,123,0,34,5,34
+pq_hybrid_pixel,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,,123,0,34,5,34
+pq_hybrid,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,,123,0,34,5,34
+pq_hybrid_proj,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,9.392534255981445,123,0,34,6,34
+pq_plain,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,4.547560214996338,123,0,33,5,33
+pq_context,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,27,Cylindrical Bollard,1,55,1,10,0,2.0805132389068604,123,0,32,5,32
+pq_contrast,Shanghai,27,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,,123,0,34,5,34
+pq_hybrid_pixel,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,,123,0,31,4,31
+pq_hybrid,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,,123,0,31,4,31
+pq_hybrid_proj,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,9.599700927734375,123,0,32,4,32
+pq_plain,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,3.548630714416504,123,0,31,5,31
+pq_context,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,57,Cylindrical Bollard,1,55,1,10,0,3.1546661853790283,123,0,31,4,31
+pq_contrast,Shanghai,57,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,,123,0,33,4,33
+pq_hybrid_pixel,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,,123,0,36,6,36
+pq_hybrid,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,,123,0,36,6,36
+pq_hybrid_proj,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,9.623053550720215,123,0,36,5,36
+pq_plain,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,4.3947014808654785,123,0,37,5,37
+pq_context,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,87,Cylindrical Bollard,1,55,1,10,0,4.299449443817139,123,0,35,5,35
+pq_contrast,Shanghai,87,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,,123,0,37,5,37
+pq_hybrid_pixel,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,,123,0,36,5,36
+pq_hybrid,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,,123,0,36,5,36
+pq_hybrid_proj,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,9.668315887451172,123,0,37,5,37
+pq_plain,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,1.764011263847351,123,0,35,5,35
+pq_context,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,101,Cylindrical Bollard,1,55,1,10,0,2.423327922821045,123,0,36,7,36
+pq_contrast,Shanghai,101,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,,123,0,36,6,36
+pq_hybrid_pixel,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,,123,0,32,5,32
+pq_hybrid,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,,123,0,32,5,32
+pq_hybrid_proj,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,9.442205429077148,123,0,33,5,33
+pq_plain,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,4.986110687255859,123,0,34,7,34
+pq_context,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,102,Cylindrical Bollard,1,55,1,10,0,5.11624002456665,123,0,34,6,34
+pq_contrast,Shanghai,102,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,,123,0,36,5,36
+pq_hybrid_pixel,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,,123,0,31,4,31
+pq_hybrid,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,,123,0,31,4,31
+pq_hybrid_proj,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,9.42229175567627,123,0,33,4,33
+pq_plain,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,2.0674376487731934,123,0,33,5,33
+pq_context,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,103,Cylindrical Bollard,1,55,1,10,0,3.2193360328674316,123,0,31,3,31
+pq_contrast,Shanghai,103,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,,123,0,31,5,31
+pq_hybrid_pixel,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,,123,0,37,5,37
+pq_hybrid,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,,123,0,37,5,37
+pq_hybrid_proj,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,9.352046966552734,123,0,34,6,34
+pq_plain,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,5.128420352935791,123,0,34,5,34
+pq_context,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,104,Cylindrical Bollard,1,55,1,10,0,5.230038166046143,123,0,33,5,33
+pq_contrast,Shanghai,104,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,,123,0,33,5,33
+pq_hybrid_pixel,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,,123,0,35,4,35
+pq_hybrid,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,,123,0,35,4,35
+pq_hybrid_proj,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,9.538239479064941,123,0,37,6,37
+pq_plain,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,3.3536975383758545,123,0,34,5,34
+pq_context,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,105,Cylindrical Bollard,1,55,1,10,0,1.853175163269043,123,0,35,6,35
+pq_contrast,Shanghai,105,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,,123,0,33,6,33
+pq_hybrid_pixel,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,,123,0,37,5,37
+pq_hybrid,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,,123,0,37,5,37
+pq_hybrid_proj,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,9.451159477233887,123,0,36,5,36
+pq_plain,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,3.598891019821167,123,0,34,5,34
+pq_context,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,106,Cylindrical Bollard,1,55,1,10,0,4.63773250579834,123,0,31,5,31
+pq_contrast,Shanghai,106,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,,123,0,32,4,32
+pq_hybrid_pixel,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,,123,0,32,4,32
+pq_hybrid,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_prior_only,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,,123,0,27,4,27
+pq_prior_only,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_proj,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,,123,0,32,4,32
+pq_hybrid_proj,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_plain,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,9.442110061645508,123,0,32,4,32
+pq_plain,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_context,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,4.256176948547363,123,0,32,5,32
+pq_context,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_contrast,Shanghai,107,Cylindrical Bollard,1,55,1,10,0,3.988100290298462,123,0,31,4,31
+pq_contrast,Shanghai,107,Manhole,3,17,2,0,0,,45,14,0,0,14
+pq_hybrid_pixel,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,,339,152,0,2,152
+pq_hybrid_pixel,Nanjing,27,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,,339,152,0,2,152
+pq_hybrid,Nanjing,27,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,,339,152,0,2,152
+pq_prior_only,Nanjing,27,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,,339,152,0,2,152
+pq_hybrid_proj,Nanjing,27,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,1.9323948621749878,339,152,0,2,152
+pq_plain,Nanjing,27,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,1.4675681591033936,339,152,0,2,152
+pq_context,Nanjing,27,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,27,Cylindrical Bollard,11,40,15,2,0,1.5389914512634277,339,152,0,2,152
+pq_contrast,Nanjing,27,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,,339,154,0,2,154
+pq_hybrid_pixel,Nanjing,57,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,,339,154,0,2,154
+pq_hybrid,Nanjing,57,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,,339,154,0,2,154
+pq_prior_only,Nanjing,57,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,,339,154,0,2,154
+pq_hybrid_proj,Nanjing,57,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,1.977393627166748,339,154,0,2,154
+pq_plain,Nanjing,57,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,0.8077087998390198,339,154,0,2,154
+pq_context,Nanjing,57,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,57,Cylindrical Bollard,11,40,15,2,0,1.4204554557800293,339,154,0,2,154
+pq_contrast,Nanjing,57,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,,339,157,0,2,157
+pq_hybrid_pixel,Nanjing,87,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,,339,157,0,2,157
+pq_hybrid,Nanjing,87,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,,339,157,0,2,157
+pq_prior_only,Nanjing,87,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,,339,157,0,2,157
+pq_hybrid_proj,Nanjing,87,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,1.9669559001922607,339,157,0,2,157
+pq_plain,Nanjing,87,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,0.8096963763237,339,157,0,2,157
+pq_context,Nanjing,87,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,87,Cylindrical Bollard,11,40,15,2,0,1.9022572040557861,339,157,0,2,157
+pq_contrast,Nanjing,87,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,,339,147,0,2,147
+pq_hybrid_pixel,Nanjing,101,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,,339,147,0,3,147
+pq_hybrid,Nanjing,101,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,,339,147,0,2,147
+pq_prior_only,Nanjing,101,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,,339,147,0,3,147
+pq_hybrid_proj,Nanjing,101,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,1.9467108249664307,339,147,0,2,147
+pq_plain,Nanjing,101,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,0.7828398942947388,339,147,0,2,147
+pq_context,Nanjing,101,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,101,Cylindrical Bollard,11,40,15,2,0,1.467127799987793,339,147,0,2,147
+pq_contrast,Nanjing,101,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,,339,154,0,2,154
+pq_hybrid_pixel,Nanjing,102,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,,339,154,0,3,154
+pq_hybrid,Nanjing,102,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,,339,154,0,2,154
+pq_prior_only,Nanjing,102,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,,339,154,0,3,154
+pq_hybrid_proj,Nanjing,102,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,1.984205961227417,339,154,0,2,154
+pq_plain,Nanjing,102,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,0.5658898949623108,339,154,0,2,154
+pq_context,Nanjing,102,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,102,Cylindrical Bollard,11,40,15,2,0,1.6892201900482178,339,154,0,2,154
+pq_contrast,Nanjing,102,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,,339,149,0,2,149
+pq_hybrid_pixel,Nanjing,103,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,,339,149,0,3,149
+pq_hybrid,Nanjing,103,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,,339,149,0,2,149
+pq_prior_only,Nanjing,103,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,,339,149,0,3,149
+pq_hybrid_proj,Nanjing,103,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,1.9711073637008667,339,149,0,2,149
+pq_plain,Nanjing,103,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,1.509831190109253,339,149,0,3,149
+pq_context,Nanjing,103,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,103,Cylindrical Bollard,11,40,15,2,0,1.6813781261444092,339,149,0,3,149
+pq_contrast,Nanjing,103,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,,339,158,0,2,158
+pq_hybrid_pixel,Nanjing,104,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,,339,158,0,2,158
+pq_hybrid,Nanjing,104,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,,339,158,0,2,158
+pq_prior_only,Nanjing,104,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,,339,158,0,2,158
+pq_hybrid_proj,Nanjing,104,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,1.9627799987792969,339,158,0,2,158
+pq_plain,Nanjing,104,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,1.4206522703170776,339,158,0,2,158
+pq_context,Nanjing,104,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,104,Cylindrical Bollard,11,40,15,2,0,1.5675349235534668,339,158,0,3,158
+pq_contrast,Nanjing,104,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,,339,147,0,2,147
+pq_hybrid_pixel,Nanjing,105,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,,339,147,0,3,147
+pq_hybrid,Nanjing,105,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,,339,147,0,2,147
+pq_prior_only,Nanjing,105,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,,339,147,0,3,147
+pq_hybrid_proj,Nanjing,105,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,1.9624654054641724,339,147,0,3,147
+pq_plain,Nanjing,105,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,0.820706307888031,339,147,0,3,147
+pq_context,Nanjing,105,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,105,Cylindrical Bollard,11,40,15,2,0,1.809049367904663,339,147,0,3,147
+pq_contrast,Nanjing,105,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,,339,151,0,2,151
+pq_hybrid_pixel,Nanjing,106,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,,339,151,0,2,151
+pq_hybrid,Nanjing,106,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,,339,151,0,2,151
+pq_prior_only,Nanjing,106,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,,339,151,0,2,151
+pq_hybrid_proj,Nanjing,106,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,1.8535254001617432,339,151,0,2,151
+pq_plain,Nanjing,106,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,1.6117353439331055,339,151,0,3,151
+pq_context,Nanjing,106,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,106,Cylindrical Bollard,11,40,15,2,0,1.758297324180603,339,151,0,2,151
+pq_contrast,Nanjing,106,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_pixel,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,,339,152,0,2,152
+pq_hybrid_pixel,Nanjing,107,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,,339,152,0,3,152
+pq_hybrid,Nanjing,107,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_prior_only,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,,339,152,0,2,152
+pq_prior_only,Nanjing,107,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_hybrid_proj,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,,339,152,0,3,152
+pq_hybrid_proj,Nanjing,107,Manhole,9,9,12,3,0,,716,140,2,27,142
+pq_plain,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,1.9834822416305542,339,152,0,3,152
+pq_plain,Nanjing,107,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_context,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,1.0299370288848877,339,152,0,3,152
+pq_context,Nanjing,107,Manhole,9,9,12,0,0,,716,140,0,0,140
+pq_contrast,Nanjing,107,Cylindrical Bollard,11,40,15,2,0,1.6115186214447021,339,152,0,2,152
+pq_contrast,Nanjing,107,Manhole,9,9,12,0,0,,716,140,0,0,140

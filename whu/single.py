@@ -39,6 +39,9 @@ class Single(Lifecycle):
         self.mask = head(11, 1)
         self.identity.requires_grad_(True)
 
+    def distribute(self, b, h, f, r, offset):
+        return self.identity.assign(b, h, f, r, offset)
+
     def forward(self, b, rows=None, cut=None):
         h, f, r = self.identity.relations(b)
         if self.directional and cut is not None:
@@ -133,7 +136,7 @@ class Single(Lifecycle):
             bridge = self.bridge(stats).squeeze(-1)
             f = f + bridge * 0.5
             r = r + bridge.T * 0.5
-        ids = self.identity.assign(b, h, f, r, bias + fb)
+        ids = self.distribute(b, h, f, r, bias + fb)
         pooled = soft_geometry(g, ids[0], True, True)
         logits, delta = self.decoder(pooled, rows)
         _, change = self.decoder(pooled, b["probe"])

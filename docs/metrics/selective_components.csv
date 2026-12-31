@@ -1,0 +1,645 @@
+arm,city,category,candidates,unmatched,correct,unknown_pairs,different,private
+guarded,Wuhan,Traffic Sign,109,21,274,130,0,0
+guarded,Wuhan,Street Light,80,15,80,33,0,0
+guarded,Wuhan,Signal Light,48,9,40,28,0,0
+guarded,Wuhan,Surveillance Camera,20,9,1,0,0,0
+guarded,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+guarded,Wuhan,Fire Hydrant,6,2,1,3,0,0
+guarded,Wuhan,Trash Bin,5,3,0,1,0,0
+guarded,Wuhan,Manhole,21,3,0,2,0,0
+guarded,Wuhan,Traffic Cone,1,1,0,0,0,0
+verify,Wuhan,Traffic Sign,109,21,274,130,0,0
+verify,Wuhan,Street Light,80,15,80,33,0,0
+verify,Wuhan,Signal Light,48,9,40,28,0,0
+verify,Wuhan,Surveillance Camera,20,9,1,0,0,0
+verify,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+verify,Wuhan,Fire Hydrant,6,2,1,3,0,0
+verify,Wuhan,Trash Bin,5,3,0,1,0,0
+verify,Wuhan,Manhole,21,3,0,2,0,0
+verify,Wuhan,Traffic Cone,1,1,0,0,0,0
+rival,Wuhan,Traffic Sign,109,21,274,130,0,0
+rival,Wuhan,Street Light,80,15,80,33,0,0
+rival,Wuhan,Signal Light,48,9,40,28,0,0
+rival,Wuhan,Surveillance Camera,20,9,1,0,0,0
+rival,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+rival,Wuhan,Fire Hydrant,6,2,1,3,0,0
+rival,Wuhan,Trash Bin,5,3,0,1,0,0
+rival,Wuhan,Manhole,21,3,0,2,0,0
+rival,Wuhan,Traffic Cone,1,1,0,0,0,0
+edge,Wuhan,Traffic Sign,109,21,244,120,0,0
+edge,Wuhan,Street Light,80,15,81,29,0,0
+edge,Wuhan,Signal Light,48,9,40,28,0,0
+edge,Wuhan,Surveillance Camera,20,9,1,0,0,0
+edge,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+edge,Wuhan,Fire Hydrant,6,2,1,3,0,0
+edge,Wuhan,Trash Bin,5,3,0,1,0,0
+edge,Wuhan,Manhole,21,3,0,2,0,0
+edge,Wuhan,Traffic Cone,1,1,0,0,0,0
+reject,Wuhan,Traffic Sign,109,21,274,130,0,0
+reject,Wuhan,Street Light,80,15,80,33,0,0
+reject,Wuhan,Signal Light,48,9,40,28,0,0
+reject,Wuhan,Surveillance Camera,20,9,1,0,0,3
+reject,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+reject,Wuhan,Fire Hydrant,6,2,1,3,0,0
+reject,Wuhan,Trash Bin,5,3,0,1,0,0
+reject,Wuhan,Manhole,21,3,0,2,0,0
+reject,Wuhan,Traffic Cone,1,1,0,0,0,0
+both,Wuhan,Traffic Sign,109,21,274,130,0,0
+both,Wuhan,Street Light,80,15,80,33,0,0
+both,Wuhan,Signal Light,48,9,40,28,0,0
+both,Wuhan,Surveillance Camera,20,9,1,0,0,3
+both,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+both,Wuhan,Fire Hydrant,6,2,1,3,0,0
+both,Wuhan,Trash Bin,5,3,0,1,0,0
+both,Wuhan,Manhole,21,3,0,2,0,0
+both,Wuhan,Traffic Cone,1,1,0,0,0,0
+strict,Wuhan,Traffic Sign,109,21,274,130,0,0
+strict,Wuhan,Street Light,80,15,80,33,0,0
+strict,Wuhan,Signal Light,48,9,40,28,0,0
+strict,Wuhan,Surveillance Camera,20,9,1,0,0,3
+strict,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+strict,Wuhan,Fire Hydrant,6,2,1,3,0,0
+strict,Wuhan,Trash Bin,5,3,0,1,0,0
+strict,Wuhan,Manhole,21,3,0,2,0,0
+strict,Wuhan,Traffic Cone,1,1,0,0,0,0
+edge_both,Wuhan,Traffic Sign,109,21,259,118,0,0
+edge_both,Wuhan,Street Light,80,15,81,29,0,0
+edge_both,Wuhan,Signal Light,48,9,40,28,0,0
+edge_both,Wuhan,Surveillance Camera,20,9,1,0,0,0
+edge_both,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+edge_both,Wuhan,Fire Hydrant,6,2,1,3,0,0
+edge_both,Wuhan,Trash Bin,5,3,0,1,0,0
+edge_both,Wuhan,Manhole,21,3,0,2,0,0
+edge_both,Wuhan,Traffic Cone,1,1,0,0,0,0
+conf,Wuhan,Traffic Sign,109,21,226,76,0,17
+conf,Wuhan,Street Light,80,15,64,20,0,12
+conf,Wuhan,Signal Light,48,9,40,28,0,3
+conf,Wuhan,Surveillance Camera,20,9,1,0,0,8
+conf,Wuhan,Cylindrical Bollard,46,12,3,7,2,4
+conf,Wuhan,Fire Hydrant,6,2,1,3,0,0
+conf,Wuhan,Trash Bin,5,3,0,1,0,1
+conf,Wuhan,Manhole,21,3,0,1,0,2
+conf,Wuhan,Traffic Cone,1,1,0,0,0,0
+post,Wuhan,Traffic Sign,109,21,274,130,0,0
+post,Wuhan,Street Light,80,15,80,33,0,0
+post,Wuhan,Signal Light,48,9,40,28,0,0
+post,Wuhan,Surveillance Camera,20,9,1,0,0,0
+post,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+post,Wuhan,Fire Hydrant,6,2,1,3,0,0
+post,Wuhan,Trash Bin,5,3,0,1,0,0
+post,Wuhan,Manhole,21,3,0,2,0,0
+post,Wuhan,Traffic Cone,1,1,0,0,0,0
+tiny,Wuhan,Traffic Sign,109,21,234,70,0,13
+tiny,Wuhan,Street Light,80,15,80,33,0,0
+tiny,Wuhan,Signal Light,48,9,36,20,0,5
+tiny,Wuhan,Surveillance Camera,20,9,1,0,0,7
+tiny,Wuhan,Cylindrical Bollard,46,12,1,5,1,9
+tiny,Wuhan,Fire Hydrant,6,2,1,1,0,1
+tiny,Wuhan,Trash Bin,5,3,0,1,0,0
+tiny,Wuhan,Manhole,21,3,0,0,0,3
+tiny,Wuhan,Traffic Cone,1,1,0,0,0,0
+size,Wuhan,Traffic Sign,109,21,237,59,0,16
+size,Wuhan,Street Light,80,15,80,33,0,0
+size,Wuhan,Signal Light,48,9,36,17,0,5
+size,Wuhan,Surveillance Camera,20,9,1,0,0,5
+size,Wuhan,Cylindrical Bollard,46,12,1,3,1,12
+size,Wuhan,Fire Hydrant,6,2,0,3,0,1
+size,Wuhan,Trash Bin,5,3,0,1,0,0
+size,Wuhan,Manhole,21,3,0,1,0,1
+size,Wuhan,Traffic Cone,1,1,0,0,0,0
+risk,Wuhan,Traffic Sign,109,21,258,60,0,16
+risk,Wuhan,Street Light,80,15,70,21,0,11
+risk,Wuhan,Signal Light,48,9,36,16,0,9
+risk,Wuhan,Surveillance Camera,20,9,1,0,0,8
+risk,Wuhan,Cylindrical Bollard,46,12,1,0,1,15
+risk,Wuhan,Fire Hydrant,6,2,0,1,0,2
+risk,Wuhan,Trash Bin,5,3,0,0,0,2
+risk,Wuhan,Manhole,21,3,0,1,0,1
+risk,Wuhan,Traffic Cone,1,1,0,0,0,0
+late,Wuhan,Traffic Sign,109,21,248,84,0,8
+late,Wuhan,Street Light,80,15,69,20,0,10
+late,Wuhan,Signal Light,48,9,40,28,0,1
+late,Wuhan,Surveillance Camera,20,9,1,0,0,0
+late,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+late,Wuhan,Fire Hydrant,6,2,1,3,0,0
+late,Wuhan,Trash Bin,5,3,0,1,0,0
+late,Wuhan,Manhole,21,3,0,2,0,0
+late,Wuhan,Traffic Cone,1,1,0,0,0,0
+aware,Wuhan,Traffic Sign,109,21,244,58,0,17
+aware,Wuhan,Street Light,80,15,80,33,0,0
+aware,Wuhan,Signal Light,48,9,36,12,0,9
+aware,Wuhan,Surveillance Camera,20,9,1,0,0,8
+aware,Wuhan,Cylindrical Bollard,46,12,0,0,1,22
+aware,Wuhan,Fire Hydrant,6,2,0,1,0,2
+aware,Wuhan,Trash Bin,5,3,0,1,0,0
+aware,Wuhan,Manhole,21,3,0,1,0,1
+aware,Wuhan,Traffic Cone,1,1,0,0,0,0
+small,Wuhan,Traffic Sign,109,21,234,70,0,13
+small,Wuhan,Street Light,80,15,80,33,0,0
+small,Wuhan,Signal Light,48,9,36,20,0,5
+small,Wuhan,Surveillance Camera,20,9,1,0,0,7
+small,Wuhan,Cylindrical Bollard,46,12,1,5,1,9
+small,Wuhan,Fire Hydrant,6,2,1,1,0,1
+small,Wuhan,Trash Bin,5,3,0,1,0,0
+small,Wuhan,Manhole,21,3,0,0,0,3
+small,Wuhan,Traffic Cone,1,1,0,0,0,0
+select,Wuhan,Traffic Sign,109,21,244,58,0,17
+select,Wuhan,Street Light,80,15,80,33,0,0
+select,Wuhan,Signal Light,48,9,36,12,0,9
+select,Wuhan,Surveillance Camera,20,9,1,0,0,8
+select,Wuhan,Cylindrical Bollard,46,12,0,0,1,22
+select,Wuhan,Fire Hydrant,6,2,0,1,0,2
+select,Wuhan,Trash Bin,5,3,0,1,0,0
+select,Wuhan,Manhole,21,3,0,1,0,1
+select,Wuhan,Traffic Cone,1,1,0,0,0,0
+shield,Wuhan,Traffic Sign,109,21,237,59,0,16
+shield,Wuhan,Street Light,80,15,80,33,0,0
+shield,Wuhan,Signal Light,48,9,36,17,0,5
+shield,Wuhan,Surveillance Camera,20,9,1,0,0,5
+shield,Wuhan,Cylindrical Bollard,46,12,1,3,1,12
+shield,Wuhan,Fire Hydrant,6,2,0,3,0,1
+shield,Wuhan,Trash Bin,5,3,0,1,0,0
+shield,Wuhan,Manhole,21,3,0,1,0,1
+shield,Wuhan,Traffic Cone,1,1,0,0,0,0
+screen,Wuhan,Traffic Sign,109,21,258,60,0,16
+screen,Wuhan,Street Light,80,15,70,21,0,11
+screen,Wuhan,Signal Light,48,9,36,16,0,9
+screen,Wuhan,Surveillance Camera,20,9,1,0,0,8
+screen,Wuhan,Cylindrical Bollard,46,12,1,0,1,15
+screen,Wuhan,Fire Hydrant,6,2,0,1,0,2
+screen,Wuhan,Trash Bin,5,3,0,0,0,2
+screen,Wuhan,Manhole,21,3,0,1,0,1
+screen,Wuhan,Traffic Cone,1,1,0,0,0,0
+repeat,Wuhan,Traffic Sign,109,21,274,130,0,0
+repeat,Wuhan,Street Light,80,15,80,33,0,0
+repeat,Wuhan,Signal Light,48,9,40,28,0,0
+repeat,Wuhan,Surveillance Camera,20,9,1,0,0,0
+repeat,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+repeat,Wuhan,Fire Hydrant,6,2,1,3,0,0
+repeat,Wuhan,Trash Bin,5,3,0,1,0,0
+repeat,Wuhan,Manhole,21,3,0,2,0,0
+repeat,Wuhan,Traffic Cone,1,1,0,0,0,0
+impact,Wuhan,Traffic Sign,109,21,274,81,0,5
+impact,Wuhan,Street Light,80,15,80,33,0,0
+impact,Wuhan,Signal Light,48,9,36,21,0,2
+impact,Wuhan,Surveillance Camera,20,9,1,0,0,0
+impact,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+impact,Wuhan,Fire Hydrant,6,2,1,3,0,0
+impact,Wuhan,Trash Bin,5,3,0,1,0,0
+impact,Wuhan,Manhole,21,3,0,2,0,0
+impact,Wuhan,Traffic Cone,1,1,0,0,0,0
+joint,Wuhan,Traffic Sign,109,21,274,81,0,5
+joint,Wuhan,Street Light,80,15,80,33,0,0
+joint,Wuhan,Signal Light,48,9,36,21,0,2
+joint,Wuhan,Surveillance Camera,20,9,1,0,0,0
+joint,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+joint,Wuhan,Fire Hydrant,6,2,1,3,0,0
+joint,Wuhan,Trash Bin,5,3,0,1,0,0
+joint,Wuhan,Manhole,21,3,0,2,0,0
+joint,Wuhan,Traffic Cone,1,1,0,0,0,0
+sparse,Wuhan,Traffic Sign,109,21,274,81,0,5
+sparse,Wuhan,Street Light,80,15,80,33,0,0
+sparse,Wuhan,Signal Light,48,9,40,28,0,0
+sparse,Wuhan,Surveillance Camera,20,9,1,0,0,0
+sparse,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+sparse,Wuhan,Fire Hydrant,6,2,1,3,0,0
+sparse,Wuhan,Trash Bin,5,3,0,1,0,0
+sparse,Wuhan,Manhole,21,3,0,2,0,0
+sparse,Wuhan,Traffic Cone,1,1,0,0,0,0
+range,Wuhan,Traffic Sign,109,21,274,81,0,5
+range,Wuhan,Street Light,80,15,80,33,0,0
+range,Wuhan,Signal Light,48,9,36,21,0,2
+range,Wuhan,Surveillance Camera,20,9,1,0,0,0
+range,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+range,Wuhan,Fire Hydrant,6,2,1,3,0,0
+range,Wuhan,Trash Bin,5,3,0,1,0,0
+range,Wuhan,Manhole,21,3,0,2,0,0
+range,Wuhan,Traffic Cone,1,1,0,0,0,0
+long,Wuhan,Traffic Sign,109,21,274,76,0,6
+long,Wuhan,Street Light,80,15,80,33,0,0
+long,Wuhan,Signal Light,48,9,36,21,0,2
+long,Wuhan,Surveillance Camera,20,9,1,0,0,0
+long,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+long,Wuhan,Fire Hydrant,6,2,1,3,0,0
+long,Wuhan,Trash Bin,5,3,0,1,0,0
+long,Wuhan,Manhole,21,3,0,2,0,0
+long,Wuhan,Traffic Cone,1,1,0,0,0,0
+distant,Wuhan,Traffic Sign,109,21,262,76,0,7
+distant,Wuhan,Street Light,80,15,76,33,0,1
+distant,Wuhan,Signal Light,48,9,36,17,0,3
+distant,Wuhan,Surveillance Camera,20,9,1,0,0,0
+distant,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+distant,Wuhan,Fire Hydrant,6,2,1,3,0,0
+distant,Wuhan,Trash Bin,5,3,0,1,0,0
+distant,Wuhan,Manhole,21,3,0,2,0,0
+distant,Wuhan,Traffic Cone,1,1,0,0,0,0
+front,Wuhan,Traffic Sign,109,21,274,92,0,4
+front,Wuhan,Street Light,80,15,80,33,0,0
+front,Wuhan,Signal Light,48,9,40,22,0,1
+front,Wuhan,Surveillance Camera,20,9,1,0,0,0
+front,Wuhan,Cylindrical Bollard,46,12,4,9,0,0
+front,Wuhan,Fire Hydrant,6,2,1,3,0,0
+front,Wuhan,Trash Bin,5,3,0,1,0,0
+front,Wuhan,Manhole,21,3,0,2,0,0
+front,Wuhan,Traffic Cone,1,1,0,0,0,0
+onset,Wuhan,Traffic Sign,109,21,274,92,0,4
+onset,Wuhan,Street Light,80,15,80,33,0,0
+onset,Wuhan,Signal Light,48,9,40,22,0,1
+onset,Wuhan,Surveillance Camera,20,9,1,0,0,0
+onset,Wuhan,Cylindrical Bollard,46,12,4,9,2,0
+onset,Wuhan,Fire Hydrant,6,2,1,3,0,0
+onset,Wuhan,Trash Bin,5,3,0,1,0,0
+onset,Wuhan,Manhole,21,3,0,2,0,0
+onset,Wuhan,Traffic Cone,1,1,0,0,0,0
+guarded,Shanghai,Traffic Sign,45,10,65,13,0,0
+guarded,Shanghai,Street Light,51,13,56,18,0,0
+guarded,Shanghai,Signal Light,13,5,1,0,0,0
+guarded,Shanghai,Surveillance Camera,2,0,0,0,0,0
+guarded,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+guarded,Shanghai,Fire Hydrant,1,1,0,0,0,0
+guarded,Shanghai,Manhole,3,0,0,0,0,0
+verify,Shanghai,Traffic Sign,45,10,65,13,0,0
+verify,Shanghai,Street Light,51,13,56,18,0,0
+verify,Shanghai,Signal Light,13,5,1,0,0,0
+verify,Shanghai,Surveillance Camera,2,0,0,0,0,0
+verify,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+verify,Shanghai,Fire Hydrant,1,1,0,0,0,0
+verify,Shanghai,Manhole,3,0,0,0,0,0
+rival,Shanghai,Traffic Sign,45,10,65,13,0,0
+rival,Shanghai,Street Light,51,13,56,18,0,0
+rival,Shanghai,Signal Light,13,5,1,0,0,0
+rival,Shanghai,Surveillance Camera,2,0,0,0,0,0
+rival,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+rival,Shanghai,Fire Hydrant,1,1,0,0,0,0
+rival,Shanghai,Manhole,3,0,0,0,0,0
+edge,Shanghai,Traffic Sign,45,10,62,13,0,0
+edge,Shanghai,Street Light,51,13,56,18,0,0
+edge,Shanghai,Signal Light,13,5,1,0,0,0
+edge,Shanghai,Surveillance Camera,2,0,0,0,0,0
+edge,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+edge,Shanghai,Fire Hydrant,1,1,0,0,0,0
+edge,Shanghai,Manhole,3,0,0,0,0,0
+reject,Shanghai,Traffic Sign,45,10,65,13,0,0
+reject,Shanghai,Street Light,51,13,56,18,0,0
+reject,Shanghai,Signal Light,13,5,1,0,0,0
+reject,Shanghai,Surveillance Camera,2,0,0,0,0,0
+reject,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+reject,Shanghai,Fire Hydrant,1,1,0,0,0,0
+reject,Shanghai,Manhole,3,0,0,0,0,0
+both,Shanghai,Traffic Sign,45,10,65,13,0,0
+both,Shanghai,Street Light,51,13,56,18,0,0
+both,Shanghai,Signal Light,13,5,1,0,0,0
+both,Shanghai,Surveillance Camera,2,0,0,0,0,0
+both,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+both,Shanghai,Fire Hydrant,1,1,0,0,0,0
+both,Shanghai,Manhole,3,0,0,0,0,0
+strict,Shanghai,Traffic Sign,45,10,65,13,0,0
+strict,Shanghai,Street Light,51,13,56,18,0,0
+strict,Shanghai,Signal Light,13,5,1,0,0,0
+strict,Shanghai,Surveillance Camera,2,0,0,0,0,0
+strict,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+strict,Shanghai,Fire Hydrant,1,1,0,0,0,0
+strict,Shanghai,Manhole,3,0,0,0,0,0
+edge_both,Shanghai,Traffic Sign,45,10,62,10,0,0
+edge_both,Shanghai,Street Light,51,13,56,17,0,0
+edge_both,Shanghai,Signal Light,13,5,1,0,0,0
+edge_both,Shanghai,Surveillance Camera,2,0,0,0,0,0
+edge_both,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+edge_both,Shanghai,Fire Hydrant,1,1,0,0,0,0
+edge_both,Shanghai,Manhole,3,0,0,0,0,0
+conf,Shanghai,Traffic Sign,45,10,62,6,0,5
+conf,Shanghai,Street Light,51,13,54,7,0,8
+conf,Shanghai,Signal Light,13,5,1,0,0,2
+conf,Shanghai,Surveillance Camera,2,0,0,0,0,0
+conf,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+conf,Shanghai,Fire Hydrant,1,1,0,0,0,0
+conf,Shanghai,Manhole,3,0,0,0,0,0
+post,Shanghai,Traffic Sign,45,10,65,13,0,0
+post,Shanghai,Street Light,51,13,56,18,0,0
+post,Shanghai,Signal Light,13,5,1,0,0,0
+post,Shanghai,Surveillance Camera,2,0,0,0,0,0
+post,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+post,Shanghai,Fire Hydrant,1,1,0,0,0,0
+post,Shanghai,Manhole,3,0,0,0,0,0
+tiny,Shanghai,Traffic Sign,45,10,51,3,0,6
+tiny,Shanghai,Street Light,51,13,56,18,0,0
+tiny,Shanghai,Signal Light,13,5,1,0,0,3
+tiny,Shanghai,Surveillance Camera,2,0,0,0,0,0
+tiny,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+tiny,Shanghai,Fire Hydrant,1,1,0,0,0,0
+tiny,Shanghai,Manhole,3,0,0,0,0,0
+size,Shanghai,Traffic Sign,45,10,57,6,0,4
+size,Shanghai,Street Light,51,13,56,18,0,0
+size,Shanghai,Signal Light,13,5,1,0,0,1
+size,Shanghai,Surveillance Camera,2,0,0,0,0,0
+size,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+size,Shanghai,Fire Hydrant,1,1,0,0,0,0
+size,Shanghai,Manhole,3,0,0,0,0,0
+risk,Shanghai,Traffic Sign,45,10,62,10,0,4
+risk,Shanghai,Street Light,51,13,56,16,0,2
+risk,Shanghai,Signal Light,13,5,1,0,0,4
+risk,Shanghai,Surveillance Camera,2,0,0,0,0,0
+risk,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+risk,Shanghai,Fire Hydrant,1,1,0,0,0,0
+risk,Shanghai,Manhole,3,0,0,0,0,0
+late,Shanghai,Traffic Sign,45,10,62,13,0,3
+late,Shanghai,Street Light,51,13,54,8,0,6
+late,Shanghai,Signal Light,13,5,1,0,0,0
+late,Shanghai,Surveillance Camera,2,0,0,0,0,0
+late,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+late,Shanghai,Fire Hydrant,1,1,0,0,0,0
+late,Shanghai,Manhole,3,0,0,0,0,0
+aware,Shanghai,Traffic Sign,45,10,62,3,0,3
+aware,Shanghai,Street Light,51,13,56,18,0,0
+aware,Shanghai,Signal Light,13,5,1,0,0,4
+aware,Shanghai,Surveillance Camera,2,0,0,0,0,0
+aware,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+aware,Shanghai,Fire Hydrant,1,1,0,0,0,0
+aware,Shanghai,Manhole,3,0,0,0,0,0
+small,Shanghai,Traffic Sign,45,10,51,3,0,6
+small,Shanghai,Street Light,51,13,56,18,0,0
+small,Shanghai,Signal Light,13,5,1,0,0,3
+small,Shanghai,Surveillance Camera,2,0,0,0,0,0
+small,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+small,Shanghai,Fire Hydrant,1,1,0,0,0,0
+small,Shanghai,Manhole,3,0,0,0,0,0
+select,Shanghai,Traffic Sign,45,10,62,3,0,3
+select,Shanghai,Street Light,51,13,56,18,0,0
+select,Shanghai,Signal Light,13,5,1,0,0,4
+select,Shanghai,Surveillance Camera,2,0,0,0,0,0
+select,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+select,Shanghai,Fire Hydrant,1,1,0,0,0,0
+select,Shanghai,Manhole,3,0,0,0,0,0
+shield,Shanghai,Traffic Sign,45,10,57,6,0,4
+shield,Shanghai,Street Light,51,13,56,18,0,0
+shield,Shanghai,Signal Light,13,5,1,0,0,1
+shield,Shanghai,Surveillance Camera,2,0,0,0,0,0
+shield,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+shield,Shanghai,Fire Hydrant,1,1,0,0,0,0
+shield,Shanghai,Manhole,3,0,0,0,0,0
+screen,Shanghai,Traffic Sign,45,10,62,10,0,4
+screen,Shanghai,Street Light,51,13,56,16,0,2
+screen,Shanghai,Signal Light,13,5,1,0,0,4
+screen,Shanghai,Surveillance Camera,2,0,0,0,0,0
+screen,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+screen,Shanghai,Fire Hydrant,1,1,0,0,0,0
+screen,Shanghai,Manhole,3,0,0,0,0,0
+repeat,Shanghai,Traffic Sign,45,10,65,13,0,0
+repeat,Shanghai,Street Light,51,13,56,18,0,0
+repeat,Shanghai,Signal Light,13,5,1,0,0,0
+repeat,Shanghai,Surveillance Camera,2,0,0,0,0,0
+repeat,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+repeat,Shanghai,Fire Hydrant,1,1,0,0,0,0
+repeat,Shanghai,Manhole,3,0,0,0,0,0
+impact,Shanghai,Traffic Sign,45,10,65,13,0,0
+impact,Shanghai,Street Light,51,13,56,18,0,0
+impact,Shanghai,Signal Light,13,5,1,0,0,0
+impact,Shanghai,Surveillance Camera,2,0,0,0,0,0
+impact,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+impact,Shanghai,Fire Hydrant,1,1,0,0,0,0
+impact,Shanghai,Manhole,3,0,0,0,0,0
+joint,Shanghai,Traffic Sign,45,10,65,13,0,0
+joint,Shanghai,Street Light,51,13,56,18,0,0
+joint,Shanghai,Signal Light,13,5,1,0,0,0
+joint,Shanghai,Surveillance Camera,2,0,0,0,0,0
+joint,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+joint,Shanghai,Fire Hydrant,1,1,0,0,0,0
+joint,Shanghai,Manhole,3,0,0,0,0,0
+sparse,Shanghai,Traffic Sign,45,10,65,13,0,0
+sparse,Shanghai,Street Light,51,13,56,18,0,0
+sparse,Shanghai,Signal Light,13,5,1,0,0,0
+sparse,Shanghai,Surveillance Camera,2,0,0,0,0,0
+sparse,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+sparse,Shanghai,Fire Hydrant,1,1,0,0,0,0
+sparse,Shanghai,Manhole,3,0,0,0,0,0
+range,Shanghai,Traffic Sign,45,10,65,13,0,0
+range,Shanghai,Street Light,51,13,56,18,0,0
+range,Shanghai,Signal Light,13,5,1,0,0,0
+range,Shanghai,Surveillance Camera,2,0,0,0,0,0
+range,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+range,Shanghai,Fire Hydrant,1,1,0,0,0,0
+range,Shanghai,Manhole,3,0,0,0,0,0
+long,Shanghai,Traffic Sign,45,10,65,13,0,0
+long,Shanghai,Street Light,51,13,56,18,0,0
+long,Shanghai,Signal Light,13,5,1,0,0,0
+long,Shanghai,Surveillance Camera,2,0,0,0,0,0
+long,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+long,Shanghai,Fire Hydrant,1,1,0,0,0,0
+long,Shanghai,Manhole,3,0,0,0,0,0
+distant,Shanghai,Traffic Sign,45,10,65,13,0,0
+distant,Shanghai,Street Light,51,13,56,18,0,0
+distant,Shanghai,Signal Light,13,5,1,0,0,0
+distant,Shanghai,Surveillance Camera,2,0,0,0,0,0
+distant,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+distant,Shanghai,Fire Hydrant,1,1,0,0,0,0
+distant,Shanghai,Manhole,3,0,0,0,0,0
+front,Shanghai,Traffic Sign,45,10,65,13,0,0
+front,Shanghai,Street Light,51,13,56,18,0,0
+front,Shanghai,Signal Light,13,5,1,0,0,0
+front,Shanghai,Surveillance Camera,2,0,0,0,0,0
+front,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+front,Shanghai,Fire Hydrant,1,1,0,0,0,0
+front,Shanghai,Manhole,3,0,0,0,0,0
+onset,Shanghai,Traffic Sign,45,10,65,13,0,0
+onset,Shanghai,Street Light,51,13,56,18,0,0
+onset,Shanghai,Signal Light,13,5,1,0,0,0
+onset,Shanghai,Surveillance Camera,2,0,0,0,0,0
+onset,Shanghai,Cylindrical Bollard,1,0,0,0,0,0
+onset,Shanghai,Fire Hydrant,1,1,0,0,0,0
+onset,Shanghai,Manhole,3,0,0,0,0,0
+guarded,Nanjing,Traffic Sign,49,19,54,22,0,0
+guarded,Nanjing,Street Light,23,1,32,2,0,0
+guarded,Nanjing,Surveillance Camera,1,0,0,0,0,0
+guarded,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+guarded,Nanjing,Trash Bin,2,0,0,0,0,0
+guarded,Nanjing,Manhole,9,0,0,0,0,0
+guarded,Nanjing,Traffic Cone,2,2,0,0,0,0
+verify,Nanjing,Traffic Sign,49,19,54,22,0,0
+verify,Nanjing,Street Light,23,1,31,2,0,0
+verify,Nanjing,Surveillance Camera,1,0,0,0,0,0
+verify,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+verify,Nanjing,Trash Bin,2,0,0,0,0,0
+verify,Nanjing,Manhole,9,0,0,0,0,0
+verify,Nanjing,Traffic Cone,2,2,0,0,0,0
+rival,Nanjing,Traffic Sign,49,19,54,22,0,0
+rival,Nanjing,Street Light,23,1,32,2,0,0
+rival,Nanjing,Surveillance Camera,1,0,0,0,0,0
+rival,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+rival,Nanjing,Trash Bin,2,0,0,0,0,0
+rival,Nanjing,Manhole,9,0,0,0,0,0
+rival,Nanjing,Traffic Cone,2,2,0,0,0,0
+edge,Nanjing,Traffic Sign,49,19,54,22,0,0
+edge,Nanjing,Street Light,23,1,32,2,0,0
+edge,Nanjing,Surveillance Camera,1,0,0,0,0,0
+edge,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+edge,Nanjing,Trash Bin,2,0,0,0,0,0
+edge,Nanjing,Manhole,9,0,0,0,0,0
+edge,Nanjing,Traffic Cone,2,2,0,0,0,0
+reject,Nanjing,Traffic Sign,49,19,54,22,0,2
+reject,Nanjing,Street Light,23,1,32,2,0,0
+reject,Nanjing,Surveillance Camera,1,0,0,0,0,0
+reject,Nanjing,Cylindrical Bollard,11,2,1,1,0,2
+reject,Nanjing,Trash Bin,2,0,0,0,0,0
+reject,Nanjing,Manhole,9,0,0,0,0,0
+reject,Nanjing,Traffic Cone,2,2,0,0,0,0
+both,Nanjing,Traffic Sign,49,19,54,22,0,2
+both,Nanjing,Street Light,23,1,31,2,0,0
+both,Nanjing,Surveillance Camera,1,0,0,0,0,0
+both,Nanjing,Cylindrical Bollard,11,2,1,1,0,2
+both,Nanjing,Trash Bin,2,0,0,0,0,0
+both,Nanjing,Manhole,9,0,0,0,0,0
+both,Nanjing,Traffic Cone,2,2,0,0,0,0
+strict,Nanjing,Traffic Sign,49,19,54,22,0,2
+strict,Nanjing,Street Light,23,1,31,2,0,0
+strict,Nanjing,Surveillance Camera,1,0,0,0,0,0
+strict,Nanjing,Cylindrical Bollard,11,2,1,1,0,2
+strict,Nanjing,Trash Bin,2,0,0,0,0,0
+strict,Nanjing,Manhole,9,0,0,0,0,0
+strict,Nanjing,Traffic Cone,2,2,0,0,0,0
+edge_both,Nanjing,Traffic Sign,49,19,54,22,0,0
+edge_both,Nanjing,Street Light,23,1,31,2,0,0
+edge_both,Nanjing,Surveillance Camera,1,0,0,0,0,0
+edge_both,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+edge_both,Nanjing,Trash Bin,2,0,0,0,0,0
+edge_both,Nanjing,Manhole,9,0,0,0,0,0
+edge_both,Nanjing,Traffic Cone,2,2,0,0,0,0
+conf,Nanjing,Traffic Sign,49,19,54,18,0,6
+conf,Nanjing,Street Light,23,1,32,0,0,4
+conf,Nanjing,Surveillance Camera,1,0,0,0,0,0
+conf,Nanjing,Cylindrical Bollard,11,2,1,1,0,2
+conf,Nanjing,Trash Bin,2,0,0,0,0,0
+conf,Nanjing,Manhole,9,0,0,0,0,1
+conf,Nanjing,Traffic Cone,2,2,0,0,0,1
+post,Nanjing,Traffic Sign,49,19,54,22,0,0
+post,Nanjing,Street Light,23,1,32,2,0,0
+post,Nanjing,Surveillance Camera,1,0,0,0,0,0
+post,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+post,Nanjing,Trash Bin,2,0,0,0,0,0
+post,Nanjing,Manhole,9,0,0,0,0,0
+post,Nanjing,Traffic Cone,2,2,0,0,0,0
+tiny,Nanjing,Traffic Sign,49,19,54,17,0,3
+tiny,Nanjing,Street Light,23,1,32,2,0,0
+tiny,Nanjing,Surveillance Camera,1,0,0,0,0,0
+tiny,Nanjing,Cylindrical Bollard,11,2,1,1,0,4
+tiny,Nanjing,Trash Bin,2,0,0,0,0,0
+tiny,Nanjing,Manhole,9,0,0,0,0,1
+tiny,Nanjing,Traffic Cone,2,2,0,0,0,0
+size,Nanjing,Traffic Sign,49,19,54,13,0,3
+size,Nanjing,Street Light,23,1,32,2,0,0
+size,Nanjing,Surveillance Camera,1,0,0,0,0,0
+size,Nanjing,Cylindrical Bollard,11,2,1,1,0,2
+size,Nanjing,Trash Bin,2,0,0,0,0,0
+size,Nanjing,Manhole,9,0,0,0,0,0
+size,Nanjing,Traffic Cone,2,2,0,0,0,0
+risk,Nanjing,Traffic Sign,49,19,54,10,0,7
+risk,Nanjing,Street Light,23,1,32,2,0,0
+risk,Nanjing,Surveillance Camera,1,0,0,0,0,0
+risk,Nanjing,Cylindrical Bollard,11,2,1,1,0,4
+risk,Nanjing,Trash Bin,2,0,0,0,0,0
+risk,Nanjing,Manhole,9,0,0,0,0,0
+risk,Nanjing,Traffic Cone,2,2,0,0,0,2
+late,Nanjing,Traffic Sign,49,19,54,22,0,1
+late,Nanjing,Street Light,23,1,32,2,0,0
+late,Nanjing,Surveillance Camera,1,0,0,0,0,0
+late,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+late,Nanjing,Trash Bin,2,0,0,0,0,0
+late,Nanjing,Manhole,9,0,0,0,0,0
+late,Nanjing,Traffic Cone,2,2,0,0,0,0
+aware,Nanjing,Traffic Sign,49,19,54,13,0,6
+aware,Nanjing,Street Light,23,1,32,2,0,0
+aware,Nanjing,Surveillance Camera,1,0,0,0,0,0
+aware,Nanjing,Cylindrical Bollard,11,2,1,1,0,4
+aware,Nanjing,Trash Bin,2,0,0,0,0,0
+aware,Nanjing,Manhole,9,0,0,0,0,0
+aware,Nanjing,Traffic Cone,2,2,0,0,0,0
+small,Nanjing,Traffic Sign,49,19,54,17,0,3
+small,Nanjing,Street Light,23,1,32,2,0,0
+small,Nanjing,Surveillance Camera,1,0,0,0,0,0
+small,Nanjing,Cylindrical Bollard,11,2,1,1,0,4
+small,Nanjing,Trash Bin,2,0,0,0,0,0
+small,Nanjing,Manhole,9,0,0,0,0,1
+small,Nanjing,Traffic Cone,2,2,0,0,0,0
+select,Nanjing,Traffic Sign,49,19,54,13,0,6
+select,Nanjing,Street Light,23,1,32,2,0,0
+select,Nanjing,Surveillance Camera,1,0,0,0,0,0
+select,Nanjing,Cylindrical Bollard,11,2,1,1,0,4
+select,Nanjing,Trash Bin,2,0,0,0,0,0
+select,Nanjing,Manhole,9,0,0,0,0,0
+select,Nanjing,Traffic Cone,2,2,0,0,0,0
+shield,Nanjing,Traffic Sign,49,19,54,13,0,3
+shield,Nanjing,Street Light,23,1,32,2,0,0
+shield,Nanjing,Surveillance Camera,1,0,0,0,0,0
+shield,Nanjing,Cylindrical Bollard,11,2,1,1,0,2
+shield,Nanjing,Trash Bin,2,0,0,0,0,0
+shield,Nanjing,Manhole,9,0,0,0,0,0
+shield,Nanjing,Traffic Cone,2,2,0,0,0,0
+screen,Nanjing,Traffic Sign,49,19,54,10,0,7
+screen,Nanjing,Street Light,23,1,32,2,0,0
+screen,Nanjing,Surveillance Camera,1,0,0,0,0,0
+screen,Nanjing,Cylindrical Bollard,11,2,1,1,0,4
+screen,Nanjing,Trash Bin,2,0,0,0,0,0
+screen,Nanjing,Manhole,9,0,0,0,0,0
+screen,Nanjing,Traffic Cone,2,2,0,0,0,2
+repeat,Nanjing,Traffic Sign,49,19,54,22,0,0
+repeat,Nanjing,Street Light,23,1,32,2,0,0
+repeat,Nanjing,Surveillance Camera,1,0,0,0,0,0
+repeat,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+repeat,Nanjing,Trash Bin,2,0,0,0,0,0
+repeat,Nanjing,Manhole,9,0,0,0,0,0
+repeat,Nanjing,Traffic Cone,2,2,0,0,0,0
+impact,Nanjing,Traffic Sign,49,19,54,13,0,2
+impact,Nanjing,Street Light,23,1,32,2,0,0
+impact,Nanjing,Surveillance Camera,1,0,0,0,0,0
+impact,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+impact,Nanjing,Trash Bin,2,0,0,0,0,0
+impact,Nanjing,Manhole,9,0,0,0,0,0
+impact,Nanjing,Traffic Cone,2,2,0,0,0,0
+joint,Nanjing,Traffic Sign,49,19,54,13,0,2
+joint,Nanjing,Street Light,23,1,32,2,0,0
+joint,Nanjing,Surveillance Camera,1,0,0,0,0,0
+joint,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+joint,Nanjing,Trash Bin,2,0,0,0,0,0
+joint,Nanjing,Manhole,9,0,0,0,0,0
+joint,Nanjing,Traffic Cone,2,2,0,0,0,0
+sparse,Nanjing,Traffic Sign,49,19,54,22,0,0
+sparse,Nanjing,Street Light,23,1,32,2,0,0
+sparse,Nanjing,Surveillance Camera,1,0,0,0,0,0
+sparse,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+sparse,Nanjing,Trash Bin,2,0,0,0,0,0
+sparse,Nanjing,Manhole,9,0,0,0,0,0
+sparse,Nanjing,Traffic Cone,2,2,0,0,0,0
+range,Nanjing,Traffic Sign,49,19,54,17,0,1
+range,Nanjing,Street Light,23,1,32,2,0,0
+range,Nanjing,Surveillance Camera,1,0,0,0,0,0
+range,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+range,Nanjing,Trash Bin,2,0,0,0,0,0
+range,Nanjing,Manhole,9,0,0,0,0,0
+range,Nanjing,Traffic Cone,2,2,0,0,0,0
+long,Nanjing,Traffic Sign,49,19,54,13,0,2
+long,Nanjing,Street Light,23,1,32,2,0,0
+long,Nanjing,Surveillance Camera,1,0,0,0,0,0
+long,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+long,Nanjing,Trash Bin,2,0,0,0,0,0
+long,Nanjing,Manhole,9,0,0,0,0,0
+long,Nanjing,Traffic Cone,2,2,0,0,0,0
+distant,Nanjing,Traffic Sign,49,19,54,13,0,2
+distant,Nanjing,Street Light,23,1,32,2,0,0
+distant,Nanjing,Surveillance Camera,1,0,0,0,0,0
+distant,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+distant,Nanjing,Trash Bin,2,0,0,0,0,0
+distant,Nanjing,Manhole,9,0,0,0,0,0
+distant,Nanjing,Traffic Cone,2,2,0,0,0,0
+front,Nanjing,Traffic Sign,49,19,54,13,0,2
+front,Nanjing,Street Light,23,1,32,2,0,0
+front,Nanjing,Surveillance Camera,1,0,0,0,0,0
+front,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+front,Nanjing,Trash Bin,2,0,0,0,0,0
+front,Nanjing,Manhole,9,0,0,0,0,0
+front,Nanjing,Traffic Cone,2,2,0,0,0,0
+onset,Nanjing,Traffic Sign,49,19,54,13,0,2
+onset,Nanjing,Street Light,23,1,32,2,0,0
+onset,Nanjing,Surveillance Camera,1,0,0,0,0,0
+onset,Nanjing,Cylindrical Bollard,11,2,1,1,0,0
+onset,Nanjing,Trash Bin,2,0,0,0,0,0
+onset,Nanjing,Manhole,9,0,0,0,0,0
+onset,Nanjing,Traffic Cone,2,2,0,0,0,0

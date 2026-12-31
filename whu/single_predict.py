@@ -30,7 +30,9 @@ def original(held, seed):
     )
 
 
-def run(arms, seed=27, tag="single", controls=True, dense=False):
+def run(arms, seed=27, tag="single", controls=True, dense=False, source=None):
+    if source is not None and (controls or dense):
+        raise ValueError("custom predictions require controls=False and dense=False")
     torch.set_num_threads(3)
     for held, c in enumerate(CITIES):
         s = load_scene(c, "regular")
@@ -62,6 +64,8 @@ def run(arms, seed=27, tag="single", controls=True, dense=False):
                 if dense
                 else checkpoint(src, c, seed).with_suffix(".npz")
             )
+            if source is not None:
+                path = source(arm, c, seed).with_suffix(".npz")
             with np.load(path) as z:
                 np.testing.assert_array_equal(z["ix"], s.ix)
                 pred = dict(z)
@@ -90,6 +94,8 @@ def run(arms, seed=27, tag="single", controls=True, dense=False):
             )
             assert np.isfinite(dep).all() and dep.min() > 0
             mode = ("dense_" if dense else "") + f"single_{arm}_{seed}"
+            if source is not None:
+                mode = f"sel_{arm}_{seed}"
             modes.append(mode)
             folder = PRED / mode
             folder.mkdir(exist_ok=True)
